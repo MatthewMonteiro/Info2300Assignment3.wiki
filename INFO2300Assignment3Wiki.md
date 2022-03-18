@@ -1,0 +1,3 @@
+Welcome to the Info2300Assignment3 wiki!
+
+Info2300Assignment3 is a Java EE web project created for Info2300 Assignment3. This project is meant to display a web page with information from an employee database. As of 2022-03-18, database connectivity is not implemented, but is something to be implemented in the future. There are some other improvements that need to be added on too. These are noted on the issues page.
